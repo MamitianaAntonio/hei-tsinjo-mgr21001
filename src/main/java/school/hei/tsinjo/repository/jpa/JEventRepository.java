@@ -7,5 +7,7 @@ import school.hei.tsinjo.repository.jpa.model.JEvent;
 
 @Repository
 public interface JEventRepository extends JpaRepository<JEvent, String> {
+  List<JEvent> findAllByClubIdOrderByCreationInstantDesc(String clubId);
+
   List<JEvent> findAllByOrderByCreationInstantDesc();
 }

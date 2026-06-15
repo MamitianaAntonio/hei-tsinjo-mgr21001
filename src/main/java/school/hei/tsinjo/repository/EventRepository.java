@@ -17,6 +17,12 @@ public class EventRepository {
   private final PaymentRepository paymentRepository;
   private final UserRepository userRepository;
 
+  public List<Event> findAllByClubIdOrderByCreationInstantDesc(String clubId) {
+    return jEventRepository.findAllByClubIdOrderByCreationInstantDesc(clubId).stream()
+        .map(jEventMapper::toDomain)
+        .toList();
+  }
+
   public Event save(Event event) {
     paymentRepository.save(event.getPayment());
     userRepository.save(event.getUser());
