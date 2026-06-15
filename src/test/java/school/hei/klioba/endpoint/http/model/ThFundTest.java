@@ -1,4 +1,4 @@
-package school.hei.tsinjo.endpoint.http.model;
+package school.hei.klioba.endpoint.http.model;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static school.hei.tsinjo.model.PaymentStatus.CONFIRMED;
@@ -9,6 +9,8 @@ import static school.hei.tsinjo.model.psp.PspType.ORANGE_MONEY;
 import java.time.Instant;
 import java.util.List;
 import org.junit.jupiter.api.Test;
+
+import school.hei.tsinjo.endpoint.http.model.ThFund;
 import school.hei.tsinjo.model.Donation;
 import school.hei.tsinjo.model.Event;
 import school.hei.tsinjo.model.Payment;

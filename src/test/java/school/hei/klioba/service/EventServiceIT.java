@@ -1,4 +1,4 @@
-package school.hei.tsinjo.service;
+package school.hei.klioba.service;
 
 import static java.util.UUID.randomUUID;
 import static org.junit.jupiter.api.Assertions.assertEquals;
@@ -17,12 +17,15 @@ import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.mock.mockito.MockBean;
 import org.springframework.test.annotation.Rollback;
-import school.hei.tsinjo.conf.FacadeIT;
+
+import school.hei.klioba.conf.FacadeIT;
 import school.hei.tsinjo.endpoint.http.model.DonationCreationForm;
 import school.hei.tsinjo.model.PaymentStatus;
 import school.hei.tsinjo.model.psp.vola.api.VolaClient;
 import school.hei.tsinjo.model.psp.vola.api.gen.client.model.Payment;
 import school.hei.tsinjo.model.psp.vola.api.gen.client.model.Payment.VerificationStatusEnum;
+import school.hei.tsinjo.service.DonationCreationFormConsumer;
+import school.hei.tsinjo.service.EventService;
 import school.hei.tsinjo.model.psp.vola.api.gen.client.model.PspPayment;
 
 class EventServiceIT extends FacadeIT {

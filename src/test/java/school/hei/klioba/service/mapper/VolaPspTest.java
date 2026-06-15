@@ -1,4 +1,4 @@
-package school.hei.tsinjo.service.mapper;
+package school.hei.klioba.service.mapper;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;

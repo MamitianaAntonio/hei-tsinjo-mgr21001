@@ -1,4 +1,4 @@
-package school.hei.tsinjo.endpoint.http;
+package school.hei.klioba.endpoint.http;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.mockito.Mockito.*;
@@ -6,6 +6,8 @@ import static org.mockito.Mockito.*;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.ui.Model;
+
+import school.hei.tsinjo.endpoint.http.ErrorHandler;
 
 class ErrorHandlerTest {
 

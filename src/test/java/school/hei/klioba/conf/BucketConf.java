@@ -1,12 +1,12 @@
-package school.hei.tsinjo.conf;
+package school.hei.klioba.conf;
 
 import org.springframework.test.context.DynamicPropertyRegistry;
 import school.hei.tsinjo.PojaGenerated;
 
 @PojaGenerated
-public class EmailConf {
+public class BucketConf {
 
   void configureProperties(DynamicPropertyRegistry registry) {
-    registry.add("aws.ses.source", () -> "dummy-ses-source");
+    registry.add("aws.s3.bucket", () -> "dummy-bucket");
   }
 }

@@ -1,4 +1,4 @@
-package school.hei.tsinjo.conf;
+package school.hei.klioba.conf;
 
 import static org.springframework.boot.test.context.SpringBootTest.WebEnvironment.RANDOM_PORT;
 

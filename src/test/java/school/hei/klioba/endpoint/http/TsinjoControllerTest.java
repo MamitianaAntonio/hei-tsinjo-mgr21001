@@ -1,4 +1,4 @@
-package school.hei.tsinjo.endpoint.http;
+package school.hei.klioba.endpoint.http;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.mockito.Mockito.*;
@@ -12,6 +12,8 @@ import org.junit.jupiter.api.Test;
 import org.springframework.security.core.Authentication;
 import org.springframework.security.oauth2.core.user.DefaultOAuth2User;
 import org.springframework.ui.Model;
+
+import school.hei.tsinjo.endpoint.http.TsinjoController;
 import school.hei.tsinjo.endpoint.http.model.DonationCreationForm;
 import school.hei.tsinjo.model.Donation;
 import school.hei.tsinjo.model.Payment;

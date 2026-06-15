@@ -1,4 +1,4 @@
-package school.hei.tsinjo.service;
+package school.hei.klioba.service;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.mockito.Mockito.mock;
@@ -14,6 +14,8 @@ import school.hei.tsinjo.model.Payment;
 import school.hei.tsinjo.model.PaymentStatus;
 import school.hei.tsinjo.model.User;
 import school.hei.tsinjo.model.psp.PspType;
+import school.hei.tsinjo.service.DonationFormService;
+import school.hei.tsinjo.service.EventService;
 
 public class DonationFormServiceTest {
 

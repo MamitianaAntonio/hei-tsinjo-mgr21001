@@ -1,4 +1,4 @@
-package school.hei.tsinjo.service;
+package school.hei.klioba.service;
 
 import static java.util.UUID.randomUUID;
 import static org.junit.jupiter.api.Assertions.assertEquals;
@@ -8,9 +8,12 @@ import static school.hei.tsinjo.model.PaymentStatus.VERIFYING;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
-import school.hei.tsinjo.conf.FacadeIT;
+
+import school.hei.klioba.conf.FacadeIT;
 import school.hei.tsinjo.endpoint.http.model.DonationCreationForm;
 import school.hei.tsinjo.model.Event;
+import school.hei.tsinjo.service.DonationCreationFormConsumer;
+import school.hei.tsinjo.service.EventService;
 
 class DonationCreationFormConsumerIT extends FacadeIT {
 

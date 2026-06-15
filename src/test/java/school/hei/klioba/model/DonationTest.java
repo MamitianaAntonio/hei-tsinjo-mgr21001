@@ -1,10 +1,15 @@
-package school.hei.tsinjo.model;
+package school.hei.klioba.model;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 
 import java.time.Instant;
 import org.junit.jupiter.api.Test;
+
+import school.hei.tsinjo.model.Donation;
+import school.hei.tsinjo.model.Payment;
+import school.hei.tsinjo.model.PaymentStatus;
+import school.hei.tsinjo.model.User;
 import school.hei.tsinjo.model.psp.PspType;
 
 class DonationTest {

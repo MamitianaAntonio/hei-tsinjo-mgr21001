@@ -1,4 +1,4 @@
-package school.hei.tsinjo.service.methods;
+package school.hei.klioba.service.methods;
 
 import static org.junit.jupiter.api.Assertions.*;
 

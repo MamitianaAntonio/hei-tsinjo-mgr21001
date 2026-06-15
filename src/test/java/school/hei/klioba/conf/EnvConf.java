@@ -1,4 +1,4 @@
-package school.hei.tsinjo.conf;
+package school.hei.klioba.conf;
 
 import org.springframework.test.context.DynamicPropertyRegistry;
 

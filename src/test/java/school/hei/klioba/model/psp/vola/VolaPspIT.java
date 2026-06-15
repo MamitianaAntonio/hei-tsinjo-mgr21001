@@ -1,4 +1,4 @@
-package school.hei.tsinjo.model.psp.vola;
+package school.hei.klioba.model.psp.vola;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static school.hei.tsinjo.model.PaymentStatus.CONFIRMED;
@@ -6,7 +6,9 @@ import static school.hei.tsinjo.model.psp.PspType.ORANGE_MONEY;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
-import school.hei.tsinjo.conf.FacadeIT;
+
+import school.hei.klioba.conf.FacadeIT;
+import school.hei.tsinjo.model.psp.vola.VolaPsp;
 
 class VolaPspIT extends FacadeIT {
   @Autowired VolaPsp volaPsp;
